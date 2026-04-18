@@ -13,11 +13,11 @@ RUN npm install --omit=dev
 COPY . .
 
 # Set environment variables (should be overridden by Cloud Run)
-ENV PORT 8080
+ENV PORT 5000
 ENV NODE_ENV production
 
 # Expose the API port
-EXPOSE 8080
+EXPOSE 5000
 
 # Start the production server
 CMD ["npm", "start"]
